@@ -17,7 +17,7 @@ dependencies {
     implementation("com.fab1an:kotlin-json-stream:1.2.3")
 
     testImplementation("org.jetbrains.kotlin:kotlin-test")
-    testImplementation("dev.zacsweers.kctfork:ksp:0.14.0")
+    testImplementation("dev.zacsweers.kctfork:ksp:0.16.0")
 }
 
 tasks.test {
